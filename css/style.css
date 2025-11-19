@@ -1,0 +1,201 @@
+/* ========================
+   Global
+======================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+}
+
+/* ========================
+   NAVBAR
+======================== */
+.navbar {
+    background-color: white;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #3498db;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    margin-top: 10px;
+}
+
+/* ===========================
+   OUR HEADQUARTER SECTION
+=========================== */
+.hq-section {
+    padding: 40px 60px;
+}
+
+.hq-section h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.hq-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px; 
+    margin-top: 20px;
+}
+
+.hq-item {
+    text-align: center;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin: 0 auto 10px auto; 
+}
+
+.hq-item p {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hq-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+
+/* MESSAGE FORM */
+.message-section {
+    background: white;
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+
+.message-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form textarea {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.result-box {
+    width: 50%;
+    padding: 15px;
+    border: 1px solid #bbb;
+    background: #fafafa;
+    border-radius: 6px;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+@media (max-width: 768px) {
+    .profile-container {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links li a {
+        font-size: 14px;
+    }
+}
+
+/* ========================
+   OUR PROFILE PAGE
+======================== */
+
+.profile-container {
+    padding: 40px 60px;
+}
+
+.profile-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.profile-section {
+    margin-bottom: 35px;
+}
+
+.profile-section h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.profile-section p,
+.profile-section ul li {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 900px;
+}
+
+.profile-section ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.created-by {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666;
+}

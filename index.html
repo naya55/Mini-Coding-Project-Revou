@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">My Website</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="our-profile.html">Our Profile</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="index.html#message-section">Message Us</a></li>
+        </ul>
+    </nav>    
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2 id="welcomeText">Hi, Welcome To Website</h2>
+        <p>We create website solution profiles</p>
+    </section>
+
+    <!-- HEADQUARTER -->
+    <section class="hq-section">
+        <h2>Our Headquarter</h2>
+    
+        <div class="hq-wrapper">
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Naya</p>
+            </div>
+    
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Carissaa</p>
+            </div>
+    
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Kimbull</p>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- MESSAGE FORM -->
+    <section id="message-section" class="message-section">
+        <h2>Message Us</h2>
+
+        <div class="message-container">
+            <!-- FORM -->
+            <form id="messageForm">
+                <label>Name</label>
+                <input type="text" id="name">
+
+                <label>Email</label>
+                <input type="email" id="email">
+
+                <label>Phone Number</label>
+                <input type="text" id="phone">
+
+                <label>Message</label>
+                <textarea id="userMessage"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <!-- RESULT -->
+            <div class="result-box">
+                <h4>Current Time: <span id="currentTime"></span></h4>
+                <p><strong>Name:</strong> <span id="resultName"></span></p>
+                <p><strong>Email:</strong> <span id="resultEmail"></span></p>
+                <p><strong>Phone:</strong> <span id="resultPhone"></span></p>
+                <p><strong>Message:</strong> <span id="resultMessage"></span></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>Created by Naya</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
